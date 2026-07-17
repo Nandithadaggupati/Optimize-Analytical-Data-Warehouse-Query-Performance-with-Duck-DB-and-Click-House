@@ -1,0 +1,9 @@
+# NYC Taxi Benchmark ignore rules
+data/
+*.duckdb
+*.duckdb.wal
+__pycache__/
+venv/
+.venv/
+.idea/
+.vscode/
